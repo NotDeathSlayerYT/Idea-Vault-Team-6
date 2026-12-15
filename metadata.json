@@ -1,0 +1,6 @@
+{
+  "name": "Money vs. Time",
+  "description": "An interactive school presentation exploring compound growth through Micah (age 25) and Liam (age 35) racing toward $1,000,000 by age 65.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
